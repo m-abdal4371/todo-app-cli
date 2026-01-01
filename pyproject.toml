@@ -1,0 +1,12 @@
+[project]
+name = "todo-cli-app"
+version = "0.1.0"
+description = "A simple in-memory todo CLI application"
+authors = [{ name = "Gemini", email = "gemini@example.com" }]
+dependencies = []
+
+[project.scripts]
+todo = "src.main:run"
+
+[tool.uv]
+src = "src"
